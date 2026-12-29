@@ -53,4 +53,4 @@ Lab4/
 
 ## Посилання
 - **Репозиторій:** https://github.com/FYZRS/web-lab-4
-- **GitHub Pages:**
+- **GitHub Pages:** https://fyzrs.github.io/web-lab-4/
